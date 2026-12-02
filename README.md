@@ -1,5 +1,5 @@
 # PrefixQuery
-PrefixQuery Source code and Supplementary Material.  
+PrefixQuery Core Source code and Supplementary Proof Material.  
 
 ## Code
 
