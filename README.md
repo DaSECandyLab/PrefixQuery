@@ -1,6 +1,8 @@
 # PrefixQuery
 PrefixQuery Core Source code and Supplementary Proof Material.  
 
+The complete source code is temporarily withheld while a patent application is being prepared (the application number will be posted here once available). The code released here embodies the core idea of the paper, and users are expected to complete the remaining implementation to run their own experiments. The full codebase will be released upon the publication of the patent application, and the exact release date will be announced here once confirmed.
+
 ## Code
 
 fasttree - the core code of our decoding attention kernel plugin.
